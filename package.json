@@ -1,8 +1,0 @@
-{
-  "name": "microplus-impression-3d",
-  "version": "1.0.0",
-  "private": true,
-  "description": "Boutique en ligne Micro+ Impression 3D",
-  "scripts": {"start":"node server.js"},
-  "dependencies": {"dotenv":"^16.4.7","express":"^4.21.2","stripe":"^17.5.0"}
-}
